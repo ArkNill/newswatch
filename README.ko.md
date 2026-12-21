@@ -1,5 +1,7 @@
 # newswatch
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [English](README.md)
 
 **뉴스 모니터링 파이프라인** — RSS 피드 수집, 전문 추출, 시맨틱 검색, 페이지 변경 추적. [QuartzUnit](https://github.com/QuartzUnit) 라이브러리로만 구축.
@@ -90,4 +92,4 @@ asyncio.run(main())
 
 ## 라이선스
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)

@@ -7,7 +7,8 @@ name = "newswatch"
 version = "0.1.0"
 description = "News monitoring pipeline — collect, extract, search, and track changes across RSS feeds."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "QuartzUnit" }]
 keywords = ["news", "rss", "monitoring", "semantic-search", "change-tracking", "llm"]

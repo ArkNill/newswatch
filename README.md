@@ -1,5 +1,7 @@
 # newswatch
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
 
 **News monitoring pipeline** — collect RSS feeds, extract full articles, search by meaning, and track page changes. Built entirely from [QuartzUnit](https://github.com/QuartzUnit) libraries.
@@ -150,7 +152,7 @@ pipeline = NewsPipeline(db_dir="/path/to/data")
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 
 ---
